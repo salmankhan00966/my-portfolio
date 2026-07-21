@@ -26,7 +26,7 @@ function ProjectCard(props) {
             rel="noopener noreferrer"
             className="demo-btn"
           >
-            Live Demo
+            Demo
           </a>
         </div>
       </div>
