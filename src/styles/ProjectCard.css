@@ -1,5 +1,5 @@
 .project-card {
-  background: white;
+  background: #1e293b;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
@@ -21,12 +21,12 @@
 }
 
 .project-content h3 {
-  color: #0b5d7a;
+  color: #f8fafc;
   margin-bottom: 12px;
 }
 
 .project-content p {
-  color: #555;
+  color: #94a3b8;
   margin-bottom: 20px;
 }
 
