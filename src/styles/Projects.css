@@ -1,0 +1,33 @@
+.projects {
+  padding: 80px 8%;
+  background: #ffffff;
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 42px;
+  color: #0b5d7a;
+  margin-bottom: 15px;
+}
+
+.projects p {
+  margin-bottom: 40px;
+  color: #666;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+@media (max-width: 992px) {
+  .projects-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+}
