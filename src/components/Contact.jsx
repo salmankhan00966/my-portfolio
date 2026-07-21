@@ -38,7 +38,7 @@ function Contact() {
           <p>
             <strong>LinkedIn:</strong>
             <br />
-            linkedin.com/in/your-profile
+            linkedin.com/in/salman-khan-832036227/
           </p>
         </div>
 
