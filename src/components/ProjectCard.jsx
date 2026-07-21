@@ -14,7 +14,7 @@ function ProjectCard(props) {
           <a
             href={props.github}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="github-btn"
           >
             GitHub
@@ -23,7 +23,7 @@ function ProjectCard(props) {
           <a
             href={props.demo}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="demo-btn"
           >
             Live Demo
