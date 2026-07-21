@@ -6,15 +6,15 @@ function Hero() {
     <section id="home" className="hero">
       {/* Left Side */}
       <div className="hero-text">
-        <h3>Hello, I'm</h3>
+        <h3>Assalam o Alaikom</h3>
 
         <h1>Salman Khan</h1>
 
         <h2>Frontend Web Developer</h2>
 
         <p>
-          I build responsive, modern and user-friendly websites using HTML, CSS,
-          JavaScript and React.js.
+          I create responsive, modern and user-friendly websites using HTML,
+          CSS, JavaScript and React.js.
         </p>
 
         <div className="hero-buttons">

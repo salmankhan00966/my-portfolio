@@ -14,9 +14,12 @@ function About() {
         <h2>About Me</h2>
 
         <p>
-          I am a Frontend Web Developer with a BS in Computer Science. I enjoy
-          building responsive, modern, and user-friendly websites using HTML,
-          CSS, JavaScript, and React.js.
+          My name is Salman Khan. I am a Frontend Web Developer with a BS in
+          Computer Science. I enjoy creating responsive, modern, and
+          user-friendly websites using HTML, CSS, JavaScript, and React.js.I
+          will be very happy to get a chance to work with your company. I always
+          want to learn more and improve my skills. I will do my best to ba a
+          valuable part of your team.
         </p>
 
         <ul>
@@ -25,8 +28,6 @@ function About() {
           <li> Responsive Website Design</li>
           <li> React.js Projects</li>
         </ul>
-
-        <button>Read More</button>
       </div>
     </section>
   );
