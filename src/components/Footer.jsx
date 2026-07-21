@@ -59,11 +59,11 @@ function Footer() {
           </a>
 
           <a
-            href="https://linkedin.com/in/your-linkedin"
+            href="https://www.linkedin.com/in/salman-khan-832036227/"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
-            <FaLinkedin />
+            LinkedIn
           </a>
 
           <a href="mailto:salmankhan.webdev@gmail.com">
