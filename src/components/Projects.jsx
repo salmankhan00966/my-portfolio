@@ -9,46 +9,39 @@ import portfolio from "../assets/images/portfolio.png";
 function Projects() {
   const projects = [
     {
-      id: 1,
-      image: spotify,
       title: "Spotify Clone",
+      image: spotify,
       description:
-        "A responsive Spotify-inspired music streaming website built with HTML, CSS, and JavaScript.",
+        "A responsive Spotify UI clone built using HTML, CSS, and JavaScript.",
       github: "https://github.com/salmankhan00966/spotify-clone",
-      demo: "#",
+      live: "https://spotify-clone-woad-rho.vercel.app",
     },
 
     {
-      id: 2,
-      image: taskManager,
       title: "My Task Manager",
+      image: taskManager,
       description:
-        "A task management application where users can add, edit, delete, and organize daily tasks.",
+        "A task manager application to add, complete, and delete tasks.",
       github: "https://github.com/salmankhan00966/my-task-manager",
-      demo: "#",
+      live: "https://my-task-manager-dj2l.vercel.app",
     },
 
     {
-      id: 3,
-      image: tourExplorer,
       title: "Tour Explorer",
-      description:
-        "A modern travel website built with React.js featuring destinations, gallery, and contact pages.",
+      image: tourExplorer,
+      description: "A responsive tourism website built with React.",
       github: "https://github.com/salmankhan00966/tour-explorer",
-      demo: "https://tour-explorer-amber.vercel.app",
+      live: "https://tour-explorer-amber.vercel.app",
     },
 
     {
-      id: 4,
-      image: portfolio,
       title: "Portfolio Website",
-      description:
-        "A personal portfolio website built with React.js to showcase my skills and projects.",
+      image: portfolio,
+      description: "My personal portfolio website built with React.",
       github: "https://github.com/salmankhan00966/my-portfolio",
-      demo: "#",
+      live: "https://my-portfolio-sage-zeta-72.vercel.app",
     },
   ];
-
   return (
     <section id="projects" className="projects">
       <h2>My Projects</h2>

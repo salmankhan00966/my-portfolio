@@ -20,10 +20,10 @@ function About() {
         </p>
 
         <ul>
-          <li>🎓 BS in Computer Science</li>
-          <li>💻 Frontend Web Developer</li>
-          <li>📱 Responsive Website Design</li>
-          <li>⚛️ React.js Projects</li>
+          <li> BS in Computer Science</li>
+          <li> Frontend Web Developer</li>
+          <li> Responsive Website Design</li>
+          <li> React.js Projects</li>
         </ul>
 
         <button>Read More</button>
